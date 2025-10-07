@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2qj2v2w2w2w2"]
+
+[ext_resource type="Script" path="res://signaling_server.gd" id="1_f8d6y"]
+
+[node name="SignalingServer" type="Node"]
+script = ExtResource("1_f8d6y")

@@ -1,0 +1,8 @@
+config_version=5
+
+[application]
+
+config/name="Godot Signaling Server"
+run/main_scene="res://signaling_server.tscn"
+config/features=PackedStringArray("4.2", "Forward Plus")
+config/icon="res://icon.svg"
